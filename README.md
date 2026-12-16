@@ -5,4 +5,4 @@ I'm a second-year **BSc Computer Science** student at Stellenbosch University fo
 - 🔭 **Currently building:** Python CLI & backend applications with SQLite and FastAPI
 - 💻 **Core Stack:** Python, Java, SQL, Git, Linux (WSL)
 - 🎯 **Goal:** Seeking software development internship opportunities to ship production code and learn from experienced engineering teams
-- 📫 **Reach me:** cnkomo85@gmail.com | [LinkedIn](www.linkedin.com/in/conley-nkomo-175412305)
+- 📫 **Reach me:** cnkomo85@gmail.com | [LinkedIn](www.linkedin.com/in/conleynkomo)
